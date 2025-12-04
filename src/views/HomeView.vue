@@ -39,15 +39,16 @@ export default {
   padding: 50px;
   background: white;
   border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
 }
 
 .welcome-card h1 {
-  color: #007bff;
+  color: #007A69;  
   margin-bottom: 10px;
+  font-size: 28px;
 }
 
-.welcome-card p {
+.welcome-card > p {
   color: #666;
   margin-bottom: 40px;
 }
@@ -60,14 +61,22 @@ export default {
 }
 
 .feature-item {
-  background: #f8f9fa;
+  background: #F5F9F8;
   padding: 30px;
   border-radius: 10px;
   width: 250px;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 122, 105, 0.15);
 }
 
 .feature-item h3 {
   margin-bottom: 10px;
+  color: #333;
 }
 
 .feature-item p {
